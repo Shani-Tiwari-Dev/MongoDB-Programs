@@ -1,0 +1,2 @@
+db.students.insertMany([{rno:1,name:"Shani",cno:1039},{rno:2,name:"Devendrakumar mali",cno:1003}]);
+db.students.find()
